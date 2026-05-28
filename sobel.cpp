@@ -8,6 +8,7 @@ int sobelX[3][3] = { {-1,0,1},
 int sobelY[3][3] = { {1,2,1},
 					{0,0,0},
 					{-1,-2,-1} };
+					
 void sobelFilter(const std::string& pathImg) {
 
 	cv::Mat img = cv::imread(pathImg, cv::IMREAD_GRAYSCALE);
